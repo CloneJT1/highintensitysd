@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
+import LatestWins from '@/components/LatestWins';
 import SiteNav from '@/components/SiteNav';
 
 export default function Home() {
@@ -63,6 +64,8 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      <LatestWins />
 
       {/* 2027 SCHEDULE */}
       <section id="schedule-2027" aria-labelledby="home-schedule-heading" className="px-4 sm:px-6 py-14 md:py-20 border-b border-white/5" style={{ backgroundColor: '#0d0000', borderTop: '4px solid #CC0000' }}>
