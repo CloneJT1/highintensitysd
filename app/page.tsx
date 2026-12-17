@@ -137,7 +137,7 @@ export default function Home() {
               <div className="rounded-xl p-5 border border-white/10 hover:border-white/20 transition-colors" style={{ backgroundColor: '#111' }}>
                 <div className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color: '#CC0000' }}>Program Milestone</div>
                 <h4 className="font-black text-lg text-white mb-1">150+ Championships and Counting</h4>
-                <p className="text-gray-400 text-sm">Over 48 league titles, 65+ tournament wins, and 39 7v7 championships since 2014. The record keeps growing.</p>
+                <p className="text-gray-400 text-sm">Over 48 league titles, 69+ tournament wins, and 39 7v7 championships since 2014. The record keeps growing.</p>
               </div>
               <div className="rounded-xl p-5 border border-white/10 hover:border-white/20 transition-colors" style={{ backgroundColor: '#111' }}>
                 <div className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color: '#CC0000' }}>Now Enrolling</div>
@@ -199,7 +199,7 @@ export default function Home() {
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-1">
           {[
             { n: '48', label: 'League Championships' },
-            { n: '65+', label: 'Tournament Titles' },
+            { n: '69+', label: 'Tournament Titles' },
             { n: '39', label: '7v7 Championships' },
             { n: '14×', label: 'Nationals Appearances' },
           ].map(s => (
@@ -890,11 +890,11 @@ export default function Home() {
         <div className="max-w-2xl mx-auto">
           <div className="text-xs font-black tracking-[0.3em] uppercase mb-4" style={{ color: '#CC0000' }}>150+ Championships</div>
           <h2 className="text-5xl font-black uppercase mb-4">The Record</h2>
-          <p className="text-gray-400 mb-8">48 league championships. 65 tournament titles. 39 7v7 championships. 14 Hall of Famers. Nationals every year since 2014.</p>
+          <p className="text-gray-400 mb-8">48 league championships. 69 tournament titles. 39 7v7 championships. 14 Hall of Famers. Nationals every year since 2014.</p>
           <div className="flex justify-center gap-4 mb-8">
             {[
               { n: '48', label: 'League Titles' },
-              { n: '65+', label: 'Tournament Titles' },
+              { n: '69+', label: 'Tournament Titles' },
               { n: '39', label: '7v7 Titles' },
               { n: '14', label: 'Hall of Famers' },
             ].map(s => (
