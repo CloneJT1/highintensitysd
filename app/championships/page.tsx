@@ -28,7 +28,7 @@ export default function Championships() {
             <div className="flex flex-wrap gap-8 mt-8">
               {[
                 { n: '48', label: 'League Super Bowls' },
-                { n: '65+', label: 'Tournament Titles' },
+                { n: '69+', label: 'Tournament Titles' },
                 { n: '39', label: '7v7 Championships' },
                 { n: '14×', label: 'Nationals Appearances' },
               ].map(s => (
@@ -81,7 +81,7 @@ export default function Championships() {
 
             {/* TOURNAMENTS */}
             <div>
-              <h2 className="text-xl font-black uppercase mb-6 pb-3 border-b border-white/10" style={{ color: '#CC0000' }}>🏆 Tournament Titles (65+)</h2>
+              <h2 className="text-xl font-black uppercase mb-6 pb-3 border-b border-white/10" style={{ color: '#CC0000' }}>🏆 Tournament Titles (69+)</h2>
               <div className="space-y-0">
                 {[
                   '2015 – NFL Flag Arizona Regional – 12U',
@@ -130,6 +130,10 @@ export default function Championships() {
                   '2026 – Hardcount OC – 12U Boys',
                   '2026 – NFL Flag Spring Classic – 12U Boys',
                   '2026 – NFL Flag Seahawks Regional – 14U Boys 🏆',
+                  '2026 – NFL Flag SD Summer Classic – 12U Girls',
+                  '2026 – NFL Flag SD Fall Classic – 12U Girls',
+                  '2026 – Hardcount Inland Empire – 13U',
+                  '2026 – Hardcount Grinch Games Winter National Championship – 13U',
                 ].map((item, i) => (
                   <div key={i} className="py-2 border-b border-white/5">
                     <span className={`text-xs leading-relaxed ${item.includes('🏆') ? 'text-yellow-300 font-bold' : 'text-gray-400'}`}>{item}</span>
